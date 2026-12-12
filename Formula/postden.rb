@@ -2,18 +2,18 @@
 class Postden < Formula
   desc "Local, privacy-focused, no-frills email"
   homepage "https://github.com/mattsverse/postden"
-  version "0.11.0"
+  version "0.11.1"
   license "MIT"
 
   # macOS installs the app with the cask of the same name.
   depends_on :linux
 
   if Hardware::CPU.arm?
-    url "https://github.com/mattsverse/postden/releases/download/v0.11.0/postden-0.11.0-aarch64-unknown-linux-gnu.tar.gz"
-    sha256 "c5c886fc62a48c797e9e21b7023792065326d2a93644b989045ad74e35ee1faa"
+    url "https://github.com/mattsverse/postden/releases/download/v0.11.1/postden-0.11.1-aarch64-unknown-linux-gnu.tar.gz"
+    sha256 "b4eb54d56d6290ec33fe6d8308b2afd3e317e706c8b724ca1b30a3981f850477"
   else
-    url "https://github.com/mattsverse/postden/releases/download/v0.11.0/postden-0.11.0-x86_64-unknown-linux-gnu.tar.gz"
-    sha256 "d623af3c16014aa557435d0c5f08fbb9e9a2ea6b78a0ee43ada0248f0839b3fd"
+    url "https://github.com/mattsverse/postden/releases/download/v0.11.1/postden-0.11.1-x86_64-unknown-linux-gnu.tar.gz"
+    sha256 "4e8a4e8c152846b5f66f603f2573742438933ebd558c539d1808692062a9f267"
   end
 
   def install
