@@ -2,18 +2,18 @@
 class Jellocal < Formula
   desc "Jellyfin client with offline downloads and local-first playback"
   homepage "https://github.com/mattsverse/jellocal"
-  version "0.5.0"
+  version "0.6.0"
   license "MIT"
 
   # macOS installs the app with the cask of the same name.
   depends_on :linux
 
   if Hardware::CPU.arm?
-    url "https://github.com/mattsverse/jellocal/releases/download/v0.5.0/jellocal-0.5.0-aarch64-unknown-linux-gnu.tar.gz"
-    sha256 "00ac8a936bdd6ddd99d8e7eeb2d2f83830d977c90d6a117cefb6dd943996b71d"
+    url "https://github.com/mattsverse/jellocal/releases/download/v0.6.0/jellocal-0.6.0-aarch64-unknown-linux-gnu.tar.gz"
+    sha256 "87f897998a2d1cbe606480f00759ac7922f651093e9a2abee58550354c5c5070"
   else
-    url "https://github.com/mattsverse/jellocal/releases/download/v0.5.0/jellocal-0.5.0-x86_64-unknown-linux-gnu.tar.gz"
-    sha256 "df971e9f93cbede75c7a33e45fbbf957e71175991c4b1e334cccc5a3d237008c"
+    url "https://github.com/mattsverse/jellocal/releases/download/v0.6.0/jellocal-0.6.0-x86_64-unknown-linux-gnu.tar.gz"
+    sha256 "180860c2fd110128227b1f91d3f7d888fea5e23a2644164c3c93cd04f3fcdd65"
   end
 
   def install
